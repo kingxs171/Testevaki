@@ -1,0 +1,576 @@
+<!DOCTYPE html><html lang="pt-PT"><head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+  <title>
+    Neste Natal, seja a família que muitos idosos não têm
+  </title>
+
+  <!-- Preload de logos PNG (fundo transparente) -->
+  <link rel="preload" as="image" href="images/Logo Sem Fundo Letra Azul.png" fetchpriority="high">
+  <link rel="preload" as="image" href="images/logo.png" fetchpriority="high">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="js/script.js"></script>
+  <noscript data-n-css=""></noscript>
+  <!-- Utmify: tracking de UTMs (online) -->
+  <script src="../../cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck="" data-utmify-prevent-subids="" async="" defer=""></script>
+
+  <!-- Google Pixel (Utmify) -->
+  <script>
+  window.googlePixelId = "69093927730a13c95dc3116c";
+  var a = document.createElement("script");
+  a.setAttribute("async", "");
+  a.setAttribute("defer", "");
+  a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel-google.js");
+  document.head.appendChild(a);
+</script>
+
+</head>
+
+<body>
+  <div class="notification-container" id="notification-container"></div>
+
+
+
+  <div id="__next">
+    <div class="page-campaign-layout_campaignPageLayout__ZK9_s" data-tracking-fundraiser-id="83625133" data-tracking-surface="fundraiser_page">
+      <div id="portal"></div>
+      <div class="t-campaign-page-template">
+        <div class="t-campaign-page-template-top" data-view-id="pg_donate_index" data-tracking-namespace="header">
+          <header class="t-campaign-page-header hrt-header hrt-header--default">
+            <div class="hrt-width-full hrt-container">
+              <nav class="hrt-header-nav" style="display: flex; justify-content: center; align-items: center; padding: 1rem 0;">
+                <div class="hrt-header-center" style="text-align: center;">
+                  <img src="images/Logo%20Sem%20Fundo%20Letra%20Azul.png" alt="Casa São Francisco de Assis" style="max-height: 45px; height: auto;">
+                </div>
+              </nav>
+            </div>
+          </header>
+        </div>
+
+        <div id="skipnav"></div>
+      </div>
+      <div class="t-campaign-page-template-alert" data-view-id="pg_donate_index">
+        <div id="alert-portal"></div>
+      </div>
+      <div id="sticky-portal">
+        <div aria-hidden="true" class="sticky_stickyCta__dBfjV" data-view-id="pg_donate_index" id="sticky-cta">
+          <div class="sticky_inner__AM7EH cta-clips-gray sticky_bottom__ma5tm">
+            <div class="hrt-disp-flex">
+              <div class="cta-clips-gray hrt-mr-1" data-element-id="btn_share_sticky" data-analytic-event-listener="true">
+                <button class="gfm-share-button hrt-primary-button hrt-primary-button--full hrt-primary-button--large hrt-primary-button--default hrt-base-button" type="button">
+                  Compartilhar
+                </button>
+              </div>
+
+              <div class="hrt-width-full" data-element-id="btn_donate_sticky" data-analytic-event-listener="true">
+
+              </div>
+            </div>
+          </div>
+        </div>
+        <main>
+
+          <div class="campaign-page_campaign__SFW7x t-campaign-page-template-content hrt-container">
+            <div class="p-campaign" data-view-id="pg_donate_index" <="" div="">
+              <div class="p-campaign-collage hrt-text-indigo-600 hrt-bg-indigo-100" style="margin-bottom: 0.5rem;">
+                <vturb-smartplayer id="vid-69052de3c6cc32882751d88e" style="display: block; margin: 0 auto; width: 100%; "></vturb-smartplayer>
+                <script type="text/javascript">
+                  var s = document.createElement("script");
+                  s.src = "https://scripts.converteai.net/2aa19565-94cf-4d92-8ab2-d5a3d7721ca2/players/69052de3c6cc32882751d88e/v4/player.js";
+                  s.async = !0;
+                  document.head.appendChild(s);
+                </script>
+              </div>
+
+              <header class="p-campaign-header">
+                <h1 class="hrt-mb-0 p-campaign-title">
+                  Neste Natal, seja a família que muitos idosos não têm
+                </h1>
+              </header>
+
+              <div class="progress-meter_progressMeter__BYOlt progress-meter progress-meter_goalBarVariantProgressMeter___rdnj">
+                <div class="progress-meter_progressBar__JQJ3f progress-meter_thickerGoalBar__dk3N_">
+                  <progress class="gfm-goal-bar gfm-goal-bar--default" id="progressBar" max="100" value="40.37"></progress>
+                </div>
+                <div class="progress-meter_progressMeterHeading__A6Slt hrt-text-body-sm">
+                  <span class="progress-meter_thickerHeading__V5Kgs">
+                    <span id="amountRaised">R$ 8,074</span> arrecadado
+                  </span>
+                </div>
+                <div class="hrt-text-body-sm hrt-text-neutral-500">
+                  R$20,000 meta<span class="hrt-ml-1 hrt-mr-1">·</span><span id="donations5">487</span> ajudaram
+                </div>
+              </div>
+
+
+
+              <div class="campaign-page_shareAndDonate__qRlrx">
+                <div>
+                  <div class="hrt-mb-1 hrt-mx-auto" data-element-id="btn_share" data-analytic-event-listener="true">
+                  </div>
+
+                  <div data-element-id="btn_donate" data-analytic-event-listener="true">
+                    <a class="gfm-donate-button hrt-primary-button hrt-primary-button--full hrt-primary-button--large hrt-primary-button--default hrt-base-button" onclick="openDonationModal(); return false;">
+                      DOAR AGORA
+                    </a>
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="p-campaign-byline">
+                <div class="m-campaign-byline">
+                  <div class="hrt-align-center hrt-disp-flex">
+                    <ul class="hrt-list-unstyled hrt-avatar-stack hrt-mr-2">
+                      <li class="hrt-avatar-stack-item hrt-avatar-stack-item--0">
+                        <div class="hrt-avatar hrt-avatar--large">
+                          <img src="images/logo.png" alt="Doação" class="hrt-avatar-img">
+                        </div>
+                      </li>
+                    </ul>
+
+
+                    <div class="m-campaign-byline-description">
+                      Casa São Francisco de Assis
+                    </div>
+                  </div>
+
+                  <section class="org-card" aria-label="Informações da organização">
+                    <div class="org-card__left">
+                      <div class="org-card__row">
+                        <span class="org-card__icon" aria-hidden="true">
+
+                          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                            <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"></path>
+                          </svg>
+                        </span>
+                        <div class="org-card__text">
+                          <strong>Localização</strong>
+                          <span>Rua Recife - Três Barras do Parana, PR · Brasil</span>
+                        </div>
+                      </div>
+
+                      <div class="org-card__row">
+                        <span class="org-card__icon" aria-hidden="true">
+
+                          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                            <path d="M3 5h18v14H3zM5 8h8v2H5zm0 4h6v2H5zm10 1.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"></path>
+                          </svg>
+                        </span>
+                        <div class="org-card__text">
+                          <strong>CNPJ</strong>
+
+                          <button id="cnpjTrigger" class="org-card__cnpj" type="button" aria-haspopup="dialog" aria-controls="cnpjModal" data-img="images/cnpj.png">
+                            86.797.867/0001-35
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="org-card__right">
+                      <span class="org-card__badge" aria-label="Organização verificada">
+                        ✅ Documentação disponível
+                      </span>
+                    </div>
+                  </section>
+
+                  <div id="cnpjModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="cnpjTitle">
+                    <div class="modal__backdrop" data-close-modal=""></div>
+                    <div class="modal__dialog" role="document">
+
+                      <div class="modal__body">
+                        <img id="cnpjImage" src="" alt="Documento do CNPJ" loading="lazy">
+                      </div>
+                      <footer class="modal__footer">
+                        <button class="modal__btn" type="button" data-close-modal="">Fechar</button>
+                      </footer>
+                    </div>
+                  </div>
+
+
+
+
+
+                </div>
+              </div>
+
+              <div class="p-campaign-description">
+                <div class="hrt-mb-0 hrt-mt-0 hrt-rule hrt-rule--horizontal"></div>
+                <div class="hrt-py-2 hrt-disp-flex hrt-align-center">
+                  <span class="hrt-tag hrt-tag--green hrt-base-tag hrt-base-tag--default" style="border: 1px solid #008748; cursor: pointer"><svg aria-hidden="true" class="hrt-icon hrt-icon--small" focusable="false" viewBox="0 0 24 24" style="margin-right: calc(1rem * 1 / 4)">
+                      <use href="#Give Charity and Hope-giving-guarantee"></use>
+
+                      <symbol fill="none" viewBox="0 0 24 24" id="Give Charity and Hope-giving-guarantee" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M20.711 4.46c.283.248.47.588.529.96a22 22 0 0 1-.18 8.13c-.78 3.34-2.91 7.59-8.63 8.88l-.4.09-.39-.08c-5.73-1.3-7.86-5.55-8.64-8.89a22 22 0 0 1-.24-8.13 1.62 1.62 0 0 1 1.48-1.36 13.16 13.16 0 0 0 7-2.28 1.07 1.07 0 0 1 1.45 0 13.11 13.11 0 0 0 7 2.28c.376.01.738.15 1.021.4ZM12.07 20.97c3.98-.9 6.5-3.51 7.5-7.76a20.55 20.55 0 0 0 .19-7.55.11.11 0 0 0-.11-.1A14.6 14.6 0 0 1 12 3.11a14.62 14.62 0 0 1-7.65 2.45.11.11 0 0 0-.11.1 20.55 20.55 0 0 0 .19 7.55c1 4.25 3.5 6.86 7.5 7.76h.14ZM12 11.29a.67.67 0 0 0 .67-.67V9.2a.67.67 0 1 0-1.34 0v1.42a.67.67 0 0 0 .67.67Zm-3 1a.66.66 0 0 0 0-.94l-1-1a.67.67 0 0 0-.92 0 .68.68 0 0 0 0 .94l1 1a.66.66 0 0 0 .92 0Zm.98.517A4 4 0 0 1 12 12.28a4.05 4.05 0 0 1 3.5 2h-7a4 4 0 0 1 1.48-1.473ZM16 10.34l-1 1a.67.67 0 0 0 0 .92.661.661 0 0 0 .94 0l1-1a.68.68 0 0 0 0-.94.68.68 0 0 0-.94.02Z" fill="currentColor"></path>
+                      </symbol>
+                    </svg>Segurança em cada gesto de solidariedade.</span>
+                </div>
+                <div class="hrt-mt-0 hrt-mb-0 hrt-rule hrt-rule--horizontal"></div>
+                <div class="campaign-description_campaignDescription__6P_RU">
+                  <div class="campaign-description_content__C1C_5 hrt-mt-3" data-testid="campaign-description">
+                    <div>
+                      <h4><strong>Neste Natal, não deixe nossos idosos sozinhos 🎄</strong></h4>
+                      <img src="images/natal.webp" alt="Imagem da campanha">
+                      <div>
+                        <p>
+                          Precisamos da sua ajuda para salvar nossos idosos. Neste Natal, mais de 30 deles enfrentam
+                          solidão e abandono, sem o mínimo para viver com dignidade. <b>Sua doação é o que pode
+                            transformar essa data na chance de um Natal digno e cheio de cuidado!</b>
+
+                        </p>
+
+                        <p>
+
+                        </p>
+                        <p>
+                        </p>
+
+                        <div data-element-id="btn_donate" data-analytic-event-listener="true">
+                          <a class="gfm-donate-button hrt-primary-button hrt-primary-button--full hrt-primary-button--large hrt-primary-button--default hrt-base-button" onclick="openDonationModal(); return false;">
+                            DOAR AGORA
+                          </a>
+                        </div>
+
+                        <div id="donationModal" class="donation-modal" aria-hidden="true" style="display:none">
+                          <div class="donation-modal__backdrop" data-close=""></div>
+
+                          <div class="donation-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="donationTitle">
+                            <div class="donation-modal__header">
+                              <h2 id="donationTitle">Qual valor deseja doar?</h2>
+                              <button class="donation-modal__close" data-close="" aria-label="Fechar">�</button>
+                            </div>
+
+                            <div class="donation-modal__body">
+
+                              <div class="donation-amounts">
+                                <button class="donation-amount-btn" data-amount="25" onclick="selectAmount(25)">R$
+                                  25</button>
+                                <button class="donation-amount-btn" data-amount="50" onclick="selectAmount(50)">R$
+                                  50</button>
+                                <button class="donation-amount-btn" data-amount="75" onclick="selectAmount(75)">R$
+                                  75</button>
+                                <button class="donation-amount-btn" data-amount="100" onclick="selectAmount(100)">R$
+                                  100</button>
+                                <button class="donation-amount-btn" data-amount="150" onclick="selectAmount(150)">R$
+                                  150</button>
+                                <button class="donation-amount-btn" data-amount="250" onclick="selectAmount(250)">R$
+                                  250</button>
+                                <button class="donation-amount-btn" data-amount="500" onclick="selectAmount(500)">R$
+                                  500</button>
+                                <button class="donation-amount-btn" data-amount="1000" onclick="selectAmount(1000)">R$
+                                  1.000</button>
+                              </div>
+
+                              <div class="donation-custom">
+                                <p>Ou o que o seu coração mandar ❤️</p>
+                                <div class="donation-custom-input">
+                                  <span class="currency-symbol">R$</span>
+                                  <input type="number" id="customAmount" placeholder="Digite o valor">
+                                </div>
+                              </div>
+
+                              <button class="donation-submit-btn" id="donationSubmitBtn" onclick="generatePix()" disabled="">DOAR AGORA</button>
+
+                              <div class="donation-loading" id="donationLoading" style="display:none">
+                                <div class="loading-spinner"></div>
+                                <p>Gerando PIX…</p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+
+
+
+                        <h4><strong>Quem somos? 💙</strong></h4>
+                        <p>
+                          Desde 1994, a Casa São Francisco de Assis, em Três Barras do Paraná, acolhe mais de 30 idosos
+                          sem lar ou família presente. <b>Oferecemos comida, remédios, fraldas e cuidados diários,
+                            garantindo dignidade e sendo a família que eles não tem mais!</b>
+                        </p>
+
+                        <section class="mi-slider" aria-label="Equipe da Casa de Idosas">
+                          <div class="mi-slider__viewport">
+                            <div class="mi-slider__track">
+
+                              <figure class="mi-slide">
+                                <img src="images/c11.webp" alt="Maria Souza, cuidadora" loading="lazy">
+                                <figcaption>
+                                  <strong> Maria Souza - </strong>
+                                  <span>Cuidadora</span>
+                                </figcaption>
+                              </figure>
+
+                              <figure class="mi-slide">
+                                <img src="images/c22.webp" alt="Ana Lima, enfermeira" loading="lazy">
+                                <figcaption>
+                                  <strong> Ana Lima - </strong>
+                                  <span>Enfermeira</span>
+                                </figcaption>
+                              </figure>
+
+                              <figure class="mi-slide">
+                                <img src="images/c33.webp" alt="Joana Alves, cozinheira" loading="lazy">
+                                <figcaption>
+                                  <strong> Joana Alves - </strong>
+                                  <span>Cozinheira</span>
+                                </figcaption>
+                              </figure>
+                            </div>
+
+                            <button class="mi-nav mi-prev" aria-label="Slide anterior">❮</button>
+                            <button class="mi-nav mi-next" aria-label="Próximo slide">❯</button>
+                          </div>
+
+                          <div class="mi-dots" role="tablist" aria-label="Seleção de slides">
+                            <button class="is-active" aria-label="Ir para o slide 1" role="tab"></button>
+                            <button aria-label="Ir para o slide 2" role="tab"></button>
+                            <button aria-label="Ir para o slide 3" role="tab"></button>
+                          </div>
+                        </section>
+
+
+
+
+
+                        <div data-element-id="btn_donate" data-analytic-event-listener="true">
+                          <a class="gfm-donate-button hrt-primary-button hrt-primary-button--full hrt-primary-button--large hrt-primary-button--default hrt-base-button" onclick="openDonationModal(); return false;">
+                            DOAR AGORA
+                          </a>
+                        </div>
+
+                        <section class="doacao-impacto" aria-labelledby="doacao-impacto-title">
+                          <div class="doacao-impacto__wrap">
+
+                            <ul class="doacao-impacto__lista" role="list">
+                              <li class="doacao-impacto__item">
+
+                                <span class="doacao-impacto__ico doacao-impacto__ico--neg" aria-hidden="true">
+                                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <path d="M15 9l-6 6M9 9l6 6"></path>
+                                  </svg>
+                                </span>
+                                <p><strong>Sem você</strong>, falta comida no prato</p>
+                              </li>
+
+                              <li class="doacao-impacto__item">
+                                <span class="doacao-impacto__ico doacao-impacto__ico--neg" aria-hidden="true">
+                                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <path d="M15 9l-6 6M9 9l6 6"></path>
+                                  </svg>
+                                </span>
+                                <p><strong>Sem você</strong>, faltam fraldas e higiene</p>
+                              </li>
+
+                              <li class="doacao-impacto__item">
+                                <span class="doacao-impacto__ico doacao-impacto__ico--neg" aria-hidden="true">
+                                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <path d="M15 9l-6 6M9 9l6 6"></path>
+                                  </svg>
+                                </span>
+                                <p><strong>Sem você</strong>, faltam remédios diários</p>
+                              </li>
+
+                              <li class="doacao-impacto__item">
+                                <span class="doacao-impacto__ico doacao-impacto__ico--neg" aria-hidden="true">
+                                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <path d="M15 9l-6 6M9 9l6 6"></path>
+                                  </svg>
+                                </span>
+                                <p><strong>Sem você</strong>, não pagamos as contas básicas</p>
+                              </li>
+
+                              <li class="doacao-impacto__item">
+                                <span class="doacao-impacto__ico doacao-impacto__ico--neg" aria-hidden="true">
+                                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <path d="M15 9l-6 6M9 9l6 6"></path>
+                                  </svg>
+                                </span>
+                                <p><strong>Sem você</strong>, não há comida, remédios nem presentes de Natal para mais
+                                  de 30 idosos</p>
+                              </li>
+                            </ul>
+
+                            <div class="doacao-impacto__pos">
+
+                              <span class="doacao-impacto__ico doacao-impacto__ico--pos" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                  <circle cx="12" cy="12" r="10"></circle>
+                                  <path d="M9 12l2 2 4-4"></path>
+                                </svg>
+                              </span>
+                              <p><strong>Com você</strong>, podemos cuidar dos vovôs e vovós e fazer um Natal digno para
+                                eles</p>
+                            </div>
+                          </div>
+                        </section>
+
+
+
+                        <div data-element-id="btn_donate" data-analytic-event-listener="true">
+                          <a class="gfm-donate-button hrt-primary-button hrt-primary-button--full hrt-primary-button--large hrt-primary-button--default hrt-base-button" onclick="openDonationModal(); return false;">
+                            DOAR AGORA
+                          </a>
+                        </div>
+
+
+
+
+
+                        <h4><strong>Metas de arrecadação! 💙</strong></h4>
+                        <img src="images/imagem%20idosos%20-%20banner.webp" alt="Imagem da campanha">
+                        <p>
+                          Precisamos arrecadar <b>R$ 20.000 até o dia 30/11 para cobrir comida, fraldas, remédios,
+                            higiene e contas da Casa São Francisco de Assis</b>. Esse valor garante dignidade e um Natal
+                          especial para mais de 30 idosos. </p>
+
+                        <p>
+                        </p>
+                        <div data-element-id="btn_donate" data-analytic-event-listener="true">
+                          <a class="gfm-donate-button hrt-primary-button hrt-primary-button--full hrt-primary-button--large hrt-primary-button--default hrt-base-button" onclick="openDonationModal(); return false;">
+                            DOAR AGORA
+                          </a>
+                        </div>
+
+                      </div>
+
+                      <div class="hrt-rule hrt-rule--horizontal"></div>
+        </div></div></div></div></div></div></main>
+
+        <section class="faq-doacoes" aria-labelledby="faqTitle">
+          <div class="faq-container">
+            <h2 id="faqTitle" class="faq-title">Perguntas frequentes 💙</h2>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>Como as doações são utilizadas?</span>
+                <svg class="faq-icon" viewBox="0 0 24 24">
+                  <path d="M6 9l6 6 6-6"></path>
+                </svg>
+              </button>
+              <div class="faq-answer">
+                <p>As doações são usadas para custear alimentação, remédios, fraldas, produtos de higiene e contas
+                  básicas da Casa São Francisco de Assis. Cada valor recebido ajuda diretamente os mais de 30 idosos
+                  acolhidos.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>Quem mantém e administra a Casa São Francisco de Assis?</span>
+                <svg class="faq-icon" viewBox="0 0 24 24">
+                  <path d="M6 9l6 6 6-6"></path>
+                </svg>
+              </button>
+              <div class="faq-answer">
+                <p>A casa é mantida por doações e administrada por uma equipe dedicada de cuidadores, voluntários e
+                  colaboradores que trabalham todos os dias para garantir o bem-estar dos idosos acolhidos.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>As doações realmente fazem diferença?</span>
+                <svg class="faq-icon" viewBox="0 0 24 24">
+                  <path d="M6 9l6 6 6-6"></path>
+                </svg>
+              </button>
+              <div class="faq-answer">
+                <p>Sim! Cada contribuição, por menor que pareça, ajuda a manter a rotina da casa funcionando — desde o
+                  café da manhã até o cuidado médico e o carinho que os idosos recebem diariamente.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>As doações são seguras?</span>
+                <svg class="faq-icon" viewBox="0 0 24 24">
+                  <path d="M6 9l6 6 6-6"></path>
+                </svg>
+              </button>
+              <div class="faq-answer">
+                <p>Sim, as doações são processadas por plataformas seguras e auditadas.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>Como posso acompanhar o impacto da minha doação?</span>
+                <svg class="faq-icon" viewBox="0 0 24 24">
+                  <path d="M6 9l6 6 6-6"></path>
+                </svg>
+              </button>
+              <div class="faq-answer">
+                <p>Publicamos regularmente atualizações nas redes sociais e no site, mostrando as melhorias, conquistas
+                  e histórias reais dos idosos beneficiados. Transparência e gratidão são pilares da nossa missão.</p>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+
+
+
+
+        <footer class="footer">
+          <div class="footer-container">
+
+            <div class="footer-brand">
+              <img src="images/logo.png" alt="Logo Casa São Francisco de Assis" class="footer-logo">
+              <div class="footer-name">
+                <h3>Casa São Francisco de Assis</h3>
+                <p>Lar de Idosos</p>
+              </div>
+            </div>
+
+            <ul class="footer-links">
+              <li><a href="#sobre">Sobre nós</a></li>
+              <li><a href="#transparencia">Transparência</a></li>
+              <li><a href="#contato">Contato</a></li>
+              <li><a href="#doar">Doe agora</a></li>
+
+            </ul>
+            <p>Rua Recife - Três Barras do Parana, PR</p>
+            <p>CNPJ 86.797.867/0001-35</p>
+
+            <div class="footer-security">
+              <span class="footer-shield">🛡️</span>
+              <p>Segurança em cada gesto de solidariedade.</p>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p>© 2025 Casa São Francisco de Assis — Todos os direitos reservados.</p>
+          </div>
+        </footer>
+
+
+
+      </div>
+
+      <div class="shared-default-footer-stores">
+
+      </div>
+    </div>
+  </div>
+  
+  
+  
+  <button class="hrt-disp-none hrt-base-button" type="button"></button>
+  
+  
+  
+
+  
+
+
+
+</body></html>
